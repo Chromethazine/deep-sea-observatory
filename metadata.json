@@ -1,0 +1,6 @@
+{
+  "name": "3D Ocean Aquarium",
+  "description": "An interactive 3D ocean ecosystem simulation featuring beautiful procedurally-animated sharks, manta rays, jellyfish, sea turtles, and schooling fish with dynamic water physics and cinematic camera tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
